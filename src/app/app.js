@@ -9,11 +9,14 @@ import { renderView } from "#libs/view/index.js";
 import ENV from "#config/env.js";
 
 const app = express();
-app.use(cors({
-   origin: ENV.ALLOW_ORIGINS?.split(",") || [],
-   credentials: true,
-   methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
-}));
+app.use(
+   cors({
+      origin: ENV.ALLOW_ORIGINS?.split(",") || [],
+      credentials: true,
+      methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
+      allowedHeaders: ["Content-Type", "Authorization"],
+   }),
+);
 app.use(express.json());
 app.use(cookieParser());
 app.use("/api-docs", ...swaggerSetup());
