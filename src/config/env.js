@@ -25,6 +25,9 @@ const ENV = {
    SMPT_MAIL: process.env.SMPT_MAIL,
    SMPT_PASSWORD: process.env.SMPT_PASSWORD,
    ALLOW_ORIGINS: process.env.ALLOW_ORIGINS,
+   //Resend
+   RESEND_API_KEY: process.env.RESEND_API_KEY,
+   MAIL_PROVIDER: process.env.MAIL_PROVIDER,
 };
 
 export default ENV;
