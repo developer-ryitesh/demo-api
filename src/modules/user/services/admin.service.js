@@ -1,5 +1,5 @@
 import createHttpError from "http-errors";
-import User from "#repositories/user.repositorie.js";
+import User from "#/repositories/user.repositorie.js";
 import { genSalt, hash } from "bcrypt";
 
 export default class AdminService {

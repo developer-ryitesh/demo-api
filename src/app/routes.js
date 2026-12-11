@@ -1,7 +1,7 @@
 import pkg from "../../package.json" with { type: "json" };
 import { Router } from "express";
-import authRoutes from "#/modules/auth/auth.routes.js";
-import userRoutes from "#/modules/user/user.routes.js";
+import authRoutes from "#//modules/auth/auth.routes.js";
+import userRoutes from "#//modules/user/user.routes.js";
 
 export default function appRoutes() {
    const routes = Router();

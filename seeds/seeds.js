@@ -1,4 +1,4 @@
-import db from "#db/index.js";
+import db from "#/db/index.js";
 import dotenv from "dotenv";
 import UserSeed from "./users/user.seed.js";
 dotenv.config({ path: "../.env" });

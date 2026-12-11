@@ -1,8 +1,8 @@
 import swaggerUi from "swagger-ui-express";
 import YAML from "yamljs";
 import path from "node:path";
-import ENV from "#config/env.js";
-import { getDirname } from "#utils/utils.js";
+import ENV from "#/config/env.js";
+import { getDirname } from "#/utils/utils.js";
 
 export default function swaggerSetup() {
    const __dirname = getDirname(import.meta.url);

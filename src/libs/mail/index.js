@@ -1,7 +1,7 @@
 import path from "node:path";
 import ejs from "ejs";
 
-import ENV from "#config/env.js";
+import ENV from "#/config/env.js";
 import SMTPProvider from "./providers/smtp.provider.js";
 import ResendProvider from "./providers/resend.provider.js";
 

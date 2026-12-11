@@ -1,6 +1,6 @@
-import ENV from "#config/env.js";
-import JWT from "#libs/jwt/index.js";
-import User from "#repositories/user.repositorie.js";
+import ENV from "#/config/env.js";
+import JWT from "#/libs/jwt/index.js";
+import User from "#/repositories/user.repositorie.js";
 import { compare, genSalt, hash } from "bcrypt";
 import createHttpError from "http-errors";
 

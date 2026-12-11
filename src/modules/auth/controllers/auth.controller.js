@@ -1,5 +1,5 @@
-import httpCookie from "#libs/cookie/index.js";
-import validate from "#libs/zod/index.js";
+import httpCookie from "#/libs/cookie/index.js";
+import validate from "#/libs/zod/index.js";
 import AuthService from "../services/auth.service.js";
 import { loginSchema, registerSchema } from "../validations/auth.validation.js";
 

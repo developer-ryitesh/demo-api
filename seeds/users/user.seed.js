@@ -1,4 +1,4 @@
-import db from "#db/index.js";
+import db from "#/db/index.js";
 import bcrypt from "bcrypt";
 
 export default async function UserSeed() {

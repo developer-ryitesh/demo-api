@@ -1,5 +1,5 @@
 import jsonwebtoken from "jsonwebtoken";
-import ENV from "#config/env.js";
+import ENV from "#/config/env.js";
 
 export default class JWT {
    static createToken = ({ data, exp }) => {

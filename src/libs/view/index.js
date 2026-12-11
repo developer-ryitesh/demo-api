@@ -1,4 +1,4 @@
-import { getDirname } from "#utils/utils.js";
+import { getDirname } from "#/utils/utils.js";
 import path from "node:path";
 import fs from "node:fs";
 import express from "express";

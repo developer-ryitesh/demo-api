@@ -25,10 +25,7 @@
       "zod": "^4.6.7"
    },
    "imports": {
-      "#*": "./src/*",
-      "#utils/*": "./src/utils/*",
-      "#config/*": "./src/config/*",
-      "#libs/*": "./src/libs/*"
+      "#*": "./src/*"
    },
    "devDependencies": {
       "cross-env": "^10.0.0",

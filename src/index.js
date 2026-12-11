@@ -1,6 +1,6 @@
 import http from "http";
-import ENV from "#config/env.js";
-import app from "#app/app.js";
+import ENV from "#/config/env.js";
+import app from "#/app/app.js";
 
 const server = http.createServer(app);
 server.listen(ENV.PORT, () => {

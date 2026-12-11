@@ -1,12 +1,12 @@
 import express from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
-import globalError from "#/middlewares/error.middleware.js";
+import globalError from "#//middlewares/error.middleware.js";
 import createHttpError from "http-errors";
 import appRoutes from "./routes.js";
 import swaggerSetup from "../../docs/index.js";
-import { renderView } from "#libs/view/index.js";
-import ENV from "#config/env.js";
+import { renderView } from "#/libs/view/index.js";
+import ENV from "#/config/env.js";
 
 const app = express();
 app.use(

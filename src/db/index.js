@@ -1,5 +1,5 @@
 import { Pool } from "pg";
-import ENV from "#config/env.js";
+import ENV from "#/config/env.js";
 
 const db = new Pool({
    host: ENV.DB_HOST,

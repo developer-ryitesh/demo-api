@@ -1,5 +1,5 @@
 import { Resend } from "resend";
-import ENV from "#config/env.js";
+import ENV from "#/config/env.js";
 
 class ResendProvider {
    resend = new Resend(ENV.RESEND_API_KEY);

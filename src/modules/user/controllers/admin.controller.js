@@ -1,6 +1,6 @@
-import Mail from "#libs/mail/index.js";
-import validate from "#libs/zod/index.js";
-import User from "#repositories/user.repositorie.js";
+import Mail from "#/libs/mail/index.js";
+import validate from "#/libs/zod/index.js";
+import User from "#/repositories/user.repositorie.js";
 import AdminService from "../services/admin.service.js";
 import { activationSchema, inviteUserSchema } from "../validations/user.validation.js";
 

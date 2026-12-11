@@ -1,4 +1,4 @@
-import db from "#db/index.js";
+import db from "#/db/index.js";
 import createHttpError from "http-errors";
 
 export default class Profile {

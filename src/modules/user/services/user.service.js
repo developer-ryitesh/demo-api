@@ -1,7 +1,7 @@
 import createHttpError from "http-errors";
 import { compare, hash } from "bcrypt";
-import Profile from "#repositories/profile.repositorie.js";
-import User from "#repositories/user.repositorie.js";
+import Profile from "#/repositories/profile.repositorie.js";
+import User from "#/repositories/user.repositorie.js";
 
 export default class UserService {
    static async session(user) {

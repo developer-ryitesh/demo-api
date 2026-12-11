@@ -1,6 +1,6 @@
 import UserService from "../services/user.service.js";
-import httpCookie from "#libs/cookie/index.js";
-import validate from "#libs/zod/index.js";
+import httpCookie from "#/libs/cookie/index.js";
+import validate from "#/libs/zod/index.js";
 import { updatePasswordSchema } from "../validations/user.validation.js";
 
 export default class UserController {
